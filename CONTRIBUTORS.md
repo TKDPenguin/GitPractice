@@ -32,7 +32,7 @@ Gordon Bie :
 
 Henry Caldwell : 
 
-Jacob Berger : 
+Jacob Berger : I have a black belt in taekwondo.
 
 Jeffrey Krapf : 
 
